@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Nueva Era Tacos | Auténtica Experiencia de Tacos & Jaripeo Mexicano</title>
+    <meta name="description" content="Bienvenidos a Nueva Era Tacos. Descubre la majestuosa fusión de la alta gastronomía mexicana con la elegancia rústica del Jaripeo tradicional. Sabores intensos, ingredientes prémium y una atmósfera inigualable. ¡Ordena en línea!">
+    <meta name="keywords" content="Nueva Era Tacos, Jaripeo Mexicano, Tacos Gourmet, Ontario CA, Comida Mexicana Auténtica, Taquería Premium, Restaurante Temático Mexicana">
+    <link rel="canonical" href="https://nuevaeratacos.online/">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nuevaeratacos.online/">
+    <meta property="og:title" content="Nueva Era Tacos | Auténtica Experiencia de Tacos & Jaripeo Mexicano">
+    <meta property="og:description" content="Descubre la majestuosa fusión de la alta gastronomía mexicana con la elegancia rústica del Jaripeo tradicional.">
+    <meta property="og:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1783196686/911a8a32-0217-4e16-8e8e-3f5dd89dbdd7_rcgrfy.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://nuevaeratacos.online/">
+    <meta property="twitter:title" content="Nueva Era Tacos | Auténtica Experiencia de Tacos & Jaripeo Mexicano">
+    <meta property="twitter:description" content="Descubre la majestuosa fusión de la alta gastronomía mexicana con la elegancia rústica del Jaripeo tradicional.">
+    <meta property="twitter:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1783196686/911a8a32-0217-4e16-8e8e-3f5dd89dbdd7_rcgrfy.jpg">
+
+    <link rel="icon" id="favicon" type="image/png" href="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1783196506/NuevaEraTacosLOGO_edie9x.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables CSS - Paleta Jaripeo de Lujo (Cueros, Soga, Oro Agave, Terracota) */
+        :root {
+            --color-primary: #d49e35;       /* Oro Agave / Hebilla de Plata-Oro */
+            --color-primary-hover: #b58328; /* Oro Viejo Coñac */
+            --color-secondary: #91230d;     /* Rojo Lazo de Sangre / Charrería */
+            --color-secondary-dark: #6e1707;
+            --color-dark: #1c110c;          /* Cuero de Montura Envejecido / Sombra */
+            --color-dark-accent: #291a13;   /* Madera de Arena de Jaripeo */
+            --color-text-dark: #2d1e16;     /* Café Marrón Profundo */
+            --color-text-light: #6e5e55;    /* Gamuza / Soga Gastada */
+            --color-bg-light: #fdfaf4;      /* Pergamino / Lienzo de Hacienda */
+            --color-white: #ffffff;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', Arial, sans-serif;
+            
+            /* Sombras e Interacciones */
+            --shadow-sm: 0 4px 6px -1px rgba(28, 17, 12, 0.05);
+            --shadow-md: 0 10px 20px -3px rgba(28, 17, 12, 0.08);
+            --shadow-lg: 0 25px 35px -5px rgba(28, 17, 12, 0.15);
+            --border-jaripeo: 2px dashed rgba(212, 158, 53, 0.4);
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Reset General */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--color-dark);
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--color-text-dark);
+            background-color: var(--color-bg-light);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        /* Patrón de Fondo Texturizado - Greca y Soga Mexicana */
+        .bg-pattern {
+            position: relative;
+        }
+        .bg-pattern::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            opacity: 0.03;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 0l40 40-40 40L0 40z' fill='%2391230d' fill-opacity='1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        /* Navbar Efecto Cristal de Hacienda */
+        .navbar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background-color: rgba(253, 250, 244, 0.9);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            z-index: 1000;
+            padding: 24px 0;
+            border-bottom: 1px solid rgba(214, 158, 53, 0.2);
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            padding: 14px 0;
+            background-color: rgba(253, 250, 244, 0.98);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-brand {
+            font-family: var(--font-serif);
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--color-dark);
+            letter-spacing: -0.5px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .navbar-brand::after {
+            content: '';
+            position: absolute;
+            bottom: -4px; left: 0; width: 40px; height: 2px;
+            background-color: var(--color-primary);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--color-dark);
+            letter-spacing: 1.5px;
+            position: relative;
+            padding: 4px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; width: 0; height: 2px;
+            background-color: var(--color-secondary);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--color-secondary);
+        }
+
+        .lang-switch {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-left: 16px;
+            border-left: 2px dashed rgba(28, 17, 12, 0.15);
+            padding-left: 24px;
+        }
+
+        .lang-btn {
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transition: var(--transition);
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        .lang-btn:hover {
+            color: var(--color-secondary);
+            background-color: rgba(145, 35, 13, 0.05);
+        }
+
+        /* Toggler Móvil */
+        .navbar-toggler {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 26px;
+            height: 18px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .toggler-icon {
+            width: 100%;
+            height: 2px;
+            background-color: var(--color-dark);
+            transition: var(--transition);
+            transform-origin: left center;
+        }
+
+        /* Hero Monumental Jaripeo - Centrado Absoluto Corregido */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 750px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1920/v1783196686/911a8a32-0217-4e16-8e8e-3f5dd89dbdd7_rcgrfy.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(to bottom, rgba(28, 17, 12, 0.45) 0%, rgba(28, 17, 12, 0.8) 75%, var(--color-dark) 100%);
+            z-index: 1;
+        }
+
+        /* Divisor de Herradura / Soga SVG en la Base del Hero */
+        .hero-divider {
+            position: absolute;
+            bottom: 0; left: 0; width: 100%;
+            overflow: hidden; line-height: 0; z-index: 2;
+        }
+
+        .hero-divider svg {
+            position: relative; display: block;
+            width: calc(100% + 1.3px); height: 80px;
+            fill: var(--color-bg-light);
+        }
+
+        /* Contenedor Flex Centrado Sin Desviaciones */
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            width: 100%;
+            max-width: 950px;
+            padding: 0 24px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Contenedor del Logo con Centrado Matemático Fijo */
+        .hero-logo-container {
+            width: 100%;
+            max-width: 180px;
+            margin: 0 auto 28px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-logo-container::before {
+            content: '';
+            position: absolute;
+            width: 210px; height: 210px;
+            border: 2px dashed var(--color-primary);
+            border-radius: 50%;
+            animation: spin-rope 20s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes spin-rope {
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero-logo {
+            width: 100%;
+            height: auto;
+            max-height: 180px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+            filter: drop-shadow(0 12px 24px rgba(0,0,0,0.6));
+            transition: var(--transition);
+        }
+
+        .hero-logo:hover {
+            transform: scale(1.05) rotate(-3deg);
+        }
+
+        .hero-subtitle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            font-family: var(--font-sans);
+            font-size: 15px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--color-primary);
+            margin-bottom: 16px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .line-decoration {
+            width: 50px;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--color-primary));
+        }
+        .line-decoration.right {
+            background: linear-gradient(to left, transparent, var(--color-primary));
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: 82px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 40px;
+            text-shadow: 0 4px 30px rgba(0,0,0,0.7);
+            letter-spacing: -1px;
+            color: var(--color-white);
+        }
+
+        .hero-title span {
+            display: block;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-weight: 400;
+            font-size: 52px;
+            color: var(--color-primary);
+            letter-spacing: 2px;
+            margin-top: 12px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 36px;
+            width: 100%;
+        }
+
+        .hero-address {
+            font-size: 16px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(41, 26, 19, 0.6);
+            padding: 10px 24px;
+            border-radius: 40px;
+            border: 1px solid rgba(214, 158, 53, 0.3);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Botones Rusticos de Alta Gama */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 40px;
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 4px;
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-filled {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #b58328 100%);
+            color: var(--color-dark);
+            border: 1px solid var(--color-primary);
+        }
+
+        .btn-filled:hover {
+            background: linear-gradient(135deg, #b58328 0%, #966b1f 100%);
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(212, 158, 53, 0.35);
+        }
+
+        .btn-outline {
+            background: rgba(28, 17, 12, 0.4);
+            border: 2px solid var(--color-primary);
+            color: var(--color-primary);
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-outline:hover {
+            background: var(--color-primary);
+            color: var(--color-dark);
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(212, 158, 53, 0.35);
+        }
+
+        /* Encabezados de Sección con Ornamento */
+        .section-header {
+            margin-bottom: 60px;
+        }
+        
+        .section-header.centered {
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--color-dark);
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+        .section-subtitle-container {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .section-subtitle-container ::before,
+        .section-subtitle-container ::after {
+            content: '★';
+            color: var(--color-primary);
+            font-size: 11px;
+            margin: 0 4px;
+        }
+
+        .line-small {
+            width: 30px;
+            height: 1px;
+            background-color: var(--color-secondary);
+        }
+
+        .section-subtitle {
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--color-secondary);
+        }
+
+        /* Historia / Hacienda Real "About Us" */
+        .about-section {
+            padding: 140px 0;
+            background-color: var(--color-bg-light);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 72px;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: var(--color-text-dark);
+            margin-bottom: 28px;
+            font-size: 17px;
+            line-height: 1.9;
+            font-weight: 400;
+            opacity: 0.95;
+        }
+
+        /* Composición de Imágenes de Hacienda (Estilo Cuadro) */
+        .about-images {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            position: relative;
+        }
+
+        .about-img-wrapper {
+            box-shadow: var(--shadow-lg);
+            border-radius: 4px;
+            overflow: hidden;
+            border: 8px solid var(--color-white);
+            outline: 1px solid rgba(214, 158, 53, 0.3);
+            transition: var(--transition);
+            background-color: var(--color-dark);
+        }
+
+        .about-img-wrapper:hover {
+            transform: scale(1.03) translateY(-8px);
+            z-index: 10;
+            box-shadow: 0 35px 60px rgba(28,17,12,0.25);
+        }
+
+        .about-img-wrapper-1 {
+            grid-column: 1 / span 10;
+            grid-row: 1;
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-img-wrapper-2 {
+            grid-column: 4 / span 9;
+            grid-row: 1;
+            margin-top: 110px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .about-img-wrapper:hover .about-image {
+            transform: scale(1.08);
+        }
+
+        /* Galería Gran Formato Jaripeo */
+        .gallery-section {
+            padding: 140px 0;
+            background-color: var(--color-white);
+            position: relative;
+            border-top: 1px solid rgba(214, 158, 53, 0.15);
+            border-bottom: 1px solid rgba(214, 158, 53, 0.15);
+        }
+
+        #gallery-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 56px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+            background-color: var(--color-dark);
+            border: 1px solid rgba(214, 158, 53, 0.15);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .gallery-item::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(to top, rgba(28, 17, 12, 0.85) 0%, rgba(28, 17, 12, 0) 65%);
+            opacity: 0;
+            z-index: 2;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover::before {
+            opacity: 1;
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.1);
+        }
+
+        /* Cajón Vaquero de Información */
+        .info-section {
+            padding: 120px 0 40px 0;
+            background-color: var(--color-bg-light);
+        }
+
+        .info-box {
+            max-width: 1140px;
+            margin: 0 auto;
+            background: var(--color-white);
+            padding: 72px 48px;
+            border-radius: 6px;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            z-index: 5;
+            border: 1px solid rgba(214, 158, 53, 0.25);
+        }
+
+        .info-box::after {
+            content: '';
+            position: absolute;
+            top: 16px; left: 16px; right: 16px; bottom: 16px;
+            border: var(--border-jaripeo);
+            border-radius: 4px;
+            pointer-events: none;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            margin-top: 56px;
+        }
+
+        .info-item {
+            text-align: center;
+            padding: 24px 16px;
+            transition: var(--transition);
+            border-radius: 4px;
+        }
+
+        .info-item:hover {
+            background-color: var(--color-bg-light);
+            transform: translateY(-6px);
+        }
+
+        .info-icon-wrapper {
+            width: 64px;
+            height: 64px;
+            background-color: rgba(145, 35, 13, 0.06);
+            color: var(--color-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px auto;
+            border: 1px solid rgba(145, 35, 13, 0.15);
+            transition: var(--transition);
+        }
+
+        .info-item:hover .info-icon-wrapper {
+            background-color: var(--color-secondary);
+            color: var(--color-white);
+            transform: rotateY(180deg);
+        }
+
+        .info-item h4 {
+            font-family: var(--font-serif);
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--color-dark);
+            margin-bottom: 14px;
+        }
+
+        .info-item p {
+            color: var(--color-text-light);
+            font-size: 15.5px;
+            line-height: 1.7;
+            font-weight: 600;
+        }
+
+        /* Footer Aristocrático Mexicano */
+        .site-footer {
+            background-color: var(--color-dark);
+            padding: 130px 0 40px 0;
+            color: rgba(255, 255, 255, 0.65);
+            position: relative;
+            border-top: 3px solid var(--color-primary);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 80px;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .footer-col {
+            text-align: center;
+        }
+
+        .footer-title {
+            font-family: var(--font-serif);
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--color-white);
+            margin-bottom: 28px;
+            letter-spacing: 0.5px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 12px;
+        }
+
+        .footer-title::after {
+            content: '★ ★ ★';
+            position: absolute;
+            bottom: -8px; left: 0; width: 100%;
+            text-align: center;
+            font-size: 9px;
+            color: var(--color-primary);
+            letter-spacing: 3px;
+        }
+
+        .footer-col p {
+            font-size: 15.5px;
+            line-height: 1.9;
+            margin-bottom: 10px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .social-links {
+            margin-top: 32px;
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+        }
+
+        .social-icon {
+            width: 48px;
+            height: 48px;
+            background-color: rgba(255, 255, 255, 0.03);
+            color: rgba(255, 255, 255, 0.75);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: var(--transition);
+        }
+
+        .social-icon:hover {
+            color: var(--color-dark);
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(212, 158, 53, 0.4);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 90px;
+            font-size: 13.5px;
+            color: rgba(255, 255, 255, 0.45);
+            border-top: 1px dashed rgba(255, 255, 255, 0.08);
+            padding-top: 35px;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-bottom a {
+            color: var(--color-primary);
+            font-weight: 700;
+        }
+
+        .footer-bottom a:hover {
+            color: var(--color-white);
+            text-decoration: underline;
+        }
+
+        /* Soporte Responsivo Fluido */
+        @media (max-width: 1024px) {
+            .hero-title { font-size: 64px; }
+            .hero-title span { font-size: 42px; }
+            .about-grid { grid-template-columns: 1fr; gap: 56px; }
+            .about-images { max-width: 600px; margin: 40px auto 0 auto; width: 100%; }
+            #gallery-container { grid-template-columns: repeat(3, 1fr); }
+            .info-grid { gap: 24px; }
+        }
+
+        @media (max-width: 768px) {
+            .navbar { padding: 18px 0; }
+            .navbar-toggler { display: flex; }
+            
+            .nav-menu {
+                position: absolute;
+                top: 100%; left: 0; right: 0;
+                flex-direction: column;
+                background-color: var(--color-bg-light);
+                padding: 40px 24px;
+                gap: 28px;
+                box-shadow: var(--shadow-lg);
+                border-top: 1px solid rgba(214, 158, 53, 0.15);
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(-20px);
+                transition: var(--transition);
+            }
+
+            .nav-menu.active {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+            }
+
+            .lang-switch {
+                margin-left: 0;
+                border-left: none;
+                padding-left: 0;
+                border-top: 1px dashed rgba(28, 17, 12, 0.15);
+                padding-top: 24px;
+                width: 100%;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .navbar-toggler.active .toggler-icon:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
+            .navbar-toggler.active .toggler-icon:nth-child(2) { opacity: 0; }
+            .navbar-toggler.active .toggler-icon:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
+
+            .hero { height: auto; padding: 180px 0 120px 0; }
+            .hero-title { font-size: 52px; }
+            .hero-title span { font-size: 34px; }
+            #gallery-container { grid-template-columns: repeat(2, 1fr); }
+            .info-grid { grid-template-columns: 1fr; gap: 36px; }
+            .footer-grid { grid-template-columns: 1fr; gap: 56px; }
+            .section-title { font-size: 36px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title { font-size: 40px; }
+            .hero-title span { font-size: 26px; }
+            .hero-buttons { flex-direction: column; width: 100%; max-width: 290px; margin: 0 auto; }
+            .btn { width: 100%; }
+            #gallery-container { grid-template-columns: 1fr; }
+            .about-image { height: 320px; }
+            .about-img-wrapper-2 { margin-top: 50px; }
+            .info-box { padding: 48px 24px; }
+        }
+
+        /* Clases de Revelación por Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(45px);
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+
+    <script>
+        // Inyección Estructural y Estado Inicial Nativo de la Aplicación
+        window.MENU_TECH_STATE = {
+            "lang": "es",
+            "showReservations": false,
+            "showAbout": true,
+            "showPromo": false,
+            "showGallery": true,
+            "showCatering": false,
+            "showInfo": true,
+            "showDelivery": false,
+            "cuid": "000000",
+            "ruid": "00000",
+            "title": "Nueva Era Tacos",
+            "logoImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1783196506/NuevaEraTacosLOGO_edie9x.png",
+            "heroAddress": "939 W Mission Blvd, Ontario, CA 91762",
+            "heroImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1920/v1783196686/911a8a32-0217-4e16-8e8e-3f5dd89dbdd7_rcgrfy.jpg",
+            "aboutImg1": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_800/v1783196653/IMG-20260630-WA0028_euhrq3.jpg",
+            "aboutImg2": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_800/v1783196658/IMG-20260630-WA0033_rpxm0l.jpg",
+            "promoBg": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "cateringBg": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "deliveryImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "gallery": [
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196668/IMG-20260630-WA0036_q1crqd.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196669/IMG-20260630-WA0033_xvjuag.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196670/IMG-20260630-WA0028_bmvhpt.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196670/IMG-20260630-WA0021_zeaxhb.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196671/IMG-20260630-WA0017_xsbv9m.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196672/IMG-20260630-WA0016_qztqer.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196672/IMG-20260630-WA0015_fwmz6k.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783196673/IMG-20260630-WA0012_fxrlb9.jpg"
+            ],
+            "contact": {
+                "phone": "(909) 391-6647",
+                "address": "939 W Mission Blvd, Ontario, CA 91762",
+                "hours": "Monday - Sunday: 7AM - 8PM"
+            },
+            "socials": [
+                {"platform": "instagram", "url": "https://www.instagram.com/nuevaera_tacos/"},
+                {"platform": "facebook", "url": "https://web.facebook.com/nuevaeratacos"}
+            ],
+            "paragraphs": {
+                "about": "At Nueva Era Tacos, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.\n\nThe secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.\n\nOur mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust"
+            },
+            "titles": {
+                "about-title": "Somos Nueva Era Tacos",
+                "about-subtitle": "Nosotros",
+                "gallery-title": "Deliciosa Comida Mexicana",
+                "gallery-subtitle": "Amor al Primer Bocado",
+                "info-title": "Información",
+                "info-subtitle": "Visítanos"
+            },
+            "info": {
+                "hours": "Monday - Sunday: 7AM - 8PM",
+                "phone": "(909) 391-6647",
+                "address": "939 W Mission Blvd, Ontario, CA 91762"
+            }
+        };
+
+        // Diccionario de Traducción de Motor de Alta Fidelidad
+        const DICTIONARY = {
+            es: {
+                home: "Inicio",
+                about: "Nosotros",
+                gallery: "Galería",
+                contact: "Contacto",
+                aboutTitle: "Somos Nueva Era Tacos",
+                aboutSubtitle: "Nosotros",
+                aboutP1: "En Nueva Era Tacos, nos enorgullece brindar a nuestros clientes una cocina mexicana vibrante y auténtica, elaborada con esmero y una rica tradición culinaria. Cada plato que servimos está lleno de sabores audaces y preparado para ofrecer una experiencia gastronómica memorable. Estamos seguros de que quedará satisfecho.",
+                aboutP2: "El secreto de nuestro éxito es sencillo: crear platos excepcionales con ingredientes frescos y de alta calidad que capturan la verdadera esencia de la cocina mexicana en cada bocado.",
+                aboutP3: "Nuestra misión es ayudarle a saborear los momentos que realmente importan. Disfrute de una excelente comida. Disfrute de una bebida refrescante. Y, sobre todo, relájese y siéntase como en casa. Agradecemos sinceramente su continuo apoyo y confianza.",
+                galleryTitle: "Deliciosa Comida Mexicana",
+                gallerySubtitle: "Amor al Primer Bocado",
+                infoTitle: "Información",
+                infoSubtitle: "Visítanos",
+                hours: "Lunes - Domingo: 7AM - 8PM",
+                phone: "Teléfono: (909) 391-6647",
+                orderOnline: "ORDENAR EN LÍNEA",
+                viewGallery: "VER GALERÍA",
+                jaripeo: "Sabor Tradicional Jaripeo",
+                passion: "Auténtica Pasión Mexicana",
+                openingHours: "Horarios",
+                contactPhone: "Teléfono",
+                contactAddress: "Dirección",
+                contactUs: "Contáctanos"
+            },
+            en: {
+                home: "Home",
+                about: "About Us",
+                gallery: "Gallery",
+                contact: "Contact",
+                aboutTitle: "We are Nueva Era Tacos",
+                aboutSubtitle: "About Us",
+                aboutP1: "At Nueva Era Tacos, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.",
+                aboutP2: "The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.",
+                aboutP3: "Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust.",
+                galleryTitle: "Delicious Mexican Food",
+                gallerySubtitle: "Love At First Bite",
+                infoTitle: "Information",
+                infoSubtitle: "Visit Us",
+                hours: "Monday - Sunday: 7AM - 8PM",
+                phone: "Phone: (909) 391-6647",
+                orderOnline: "ORDER ONLINE",
+                viewGallery: "VIEW GALLERY",
+                jaripeo: "Traditional Jaripeo Flavor",
+                passion: "Authentic Mexican Passion",
+                openingHours: "Opening Hours",
+                contactPhone: "Phone",
+                contactAddress: "Address",
+                contactUs: "Contact Us"
+            }
+        };
+    </script>
+</head>
+<body class="bg-pattern">
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="navbar-brand" id="nav-brand">Nueva Era Tacos</a>
+            
+            <button class="navbar-toggler" id="navbar-toggler" aria-label="Toggle navigation">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" id="menu-home" data-es="Inicio" data-en="Home">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about-section" class="nav-link" id="menu-about" data-es="Nosotros" data-en="About Us">Nosotros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery-section" class="nav-link" id="menu-gallery" data-es="Galería" data-en="Gallery">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#info-section" class="nav-link" id="menu-contact" data-es="Contacto" data-en="Contact">Contacto</a>
+                </li>
+                <li class="nav-item lang-switch">
+                    <span id="lang-es" class="lang-btn">ES</span>
+                    <span style="color: rgba(28,17,12,0.2); font-size: 12px; font-weight: bold;">|</span>
+                    <span id="lang-en" class="lang-btn">EN</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero-section">
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1783196506/NuevaEraTacosLOGO_edie9x.png" id="hero-logo" alt="Nueva Era Tacos Logo" class="hero-logo" width="180" height="180">
+            </div>
+            
+            <div class="hero-subtitle">
+                <span class="line-decoration"></span>
+                <span id="hero-jaripeo-tag" data-es="Sabor Tradicional Jaripeo" data-en="Traditional Jaripeo Flavor">Sabor Tradicional Jaripeo</span>
+                <span class="line-decoration right"></span>
+            </div>
+            
+            <h1 class="hero-title" id="hero-main-title">
+                Nueva Era Tacos
+                <span id="hero-passion-tag" data-es="Auténtica Pasión Mexicana" data-en="Authentic Mexican Passion">Auténtica Pasión Mexicana</span>
+            </h1>
+            
+            <div class="hero-buttons">
+                <a href="https://nuevaeratacos.onlineordering.io/es?locationId=1446705&orderMode=in_store_pickup" id="order-online-btn" class="btn btn-filled" data-es="ORDENAR EN LÍNEA" data-en="ORDER ONLINE">
+                    ORDENAR EN LÍNEA
+                </a>
+                
+                <a href="#gallery-section" id="view-gallery-btn" class="btn btn-outline" data-es="VER GALERÍA" data-en="VIEW GALLERY">
+                    VER GALERÍA
+                </a>
+
+                <div id="hero-reservations-wrapper" style="display: none;">
+                    <menutech-reservations id="hero-reservations" cuid="000000" ruid="00000" background="#1c110c" color="#ffffff" data-glf-cuid="000000" data-glf-ruid="00000" data-glf-reservation="true">
+                    </menutech-reservations>
+                </div>
+            </div>
+            
+            <div class="hero-address-wrapper">
+                <p class="hero-address" id="hero-address">
+                    <svg style="width:18px;height:18px;fill:currentColor;vertical-align:middle;" viewBox="0 0 24 24"><path d="M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2M12,4A5,5 0 0,1 17,9C17,12.42 13,17.64 12,18.9C11,17.64 7,12.42 7,9A5,5 0 0,1 12,4M12,6A3,3 0 0,0 9,9A3,3 0 0,0 12,12A3,3 0 0,0 15,9A3,3 0 0,0 12,6Z"/></svg>
+                    939 W Mission Blvd, Ontario, CA 91762
+                </p>
+            </div>
+        </div>
+
+        <div class="hero-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,42.4V0Z" opacity=".25"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,104.5,23.33,41.7,17.29,81,44.34,127,49.21,43.43,4.6,83-13.09,121-35c30.24-17.5,59.32-37.33,93.47-48.4,56.55-18.34,116.88-13.43,173.34,7.66C1130.75,17.18,1167.31,34.9,1200,52.6V0Z" opacity=".45"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"></path>
+            </svg>
+        </div>
+    </header>
+
+    <section class="about-section id-anchor reveal" id="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="section-header">
+                        <h2 class="section-title" id="about-title">Somos Nueva Era Tacos</h2>
+                        <div class="section-subtitle-container">
+                            <span class="line-small"></span>
+                            <span class="section-subtitle" id="about-subtitle">Nosotros</span>
+                        </div>
+                    </div>
+                    <p id="about-p1">En Nueva Era Tacos, nos enorgullece brindar a nuestros clientes una cocina mexicana vibrante y auténtica, elaborada con esmero y una rica tradición culinaria. Cada plato que servimos está lleno de sabores audaces y preparado para ofrecer una experiencia gastronómica memorable. Estamos seguros de que quedará satisfecho.</p>
+                    <p id="about-p2">El secreto de nuestro éxito es sencillo: crear platos excepcionales con ingredientes frescos y de alta calidad que capturan la verdadera esencia de la cocina mexicana en cada bocado.</p>
+                    <p id="about-p3">Nuestra misión es ayudarle a saborear los momentos que realmente importan. Disfrute de una excelente comida. Disfrute de una bebida refrescante. Y, sobre todo, relájese y siéntase como en casa. Agradecemos sinceramente su continuo apoyo y confianza.</p>
+                </div>
+                
+                <div class="about-images">
+                    <div class="about-img-wrapper about-img-wrapper-1">
+                        <img id="about-img-1" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_800/v1783196653/IMG-20260630-WA0028_euhrq3.jpg" alt="Platillo de Tacos Tradicionales Jaripeo 1" class="about-image" loading="lazy" width="400" height="450">
+                    </div>
+                    <div class="about-img-wrapper about-img-wrapper-2">
+                        <img id="about-img-2" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_800/v1783196658/IMG-20260630-WA0033_rpxm0l.jpg" alt="Platillo de Tacos Tradicionales Jaripeo 2" class="about-image" loading="lazy" width="400" height="450">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section id-anchor reveal" id="gallery-section">
+        <div class="container">
+            <div class="section-header centered">
+                <h2 class="section-title" id="gallery-title">Deliciosa Comida Mexicana</h2>
+                <div class="section-subtitle-container centered">
+                    <span class="line-small"></span>
+                    <span class="section-subtitle" id="gallery-subtitle">Amor al Primer Bocado</span>
+                </div>
+            </div>
+            
+            <div id="gallery-container">
+                </div>
+        </div>
+    </section>
+
+    <section class="info-section id-anchor reveal" id="info-section">
+        <div class="container">
+            <div class="info-box">
+                <div class="section-header centered">
+                    <h2 class="section-title" id="info-title">Información</h2>
+                    <div class="section-subtitle-container centered">
+                        <span class="line-small"></span>
+                        <span class="section-subtitle" id="info-subtitle">Visítanos</span>
+                    </div>
+                </div>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon-wrapper">
+                            <svg style="width:24px;height:24px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z"/></svg>
+                        </div>
+                        <h4 id="info-h4-hours">Horarios</h4>
+                        <p id="info-hours">Lunes - Domingo: 7AM - 8PM</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon-wrapper">
+                            <svg style="width:24px;height:24px;" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+                        </div>
+                        <h4 id="info-h4-phone">Teléfono</h4>
+                        <p id="info-phone">(909) 391-6647</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon-wrapper">
+                            <svg style="width:24px;height:24px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z"/></svg>
+                        </div>
+                        <h4 id="info-h4-address">Dirección</h4>
+                        <p id="info-address">939 W Mission Blvd, Ontario, CA 91762</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer reveal">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title" id="footer-contact-title">Contáctanos</h4>
+                    <p id="footer-address">939 W Mission Blvd, Ontario, CA 91762</p>
+                    <p id="footer-phone">Teléfono: (909) 391-6647</p>
+                    <div id="social-icons" class="social-links">
+                        </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title" id="footer-hours-title">Horarios</h4>
+                    <p id="footer-hours">Lunes - Domingo: 7AM - 8PM</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                © 2015 - <span id="copyright-year"></span> Nueva Era Tacos | Powered by <a href="https://menutech.xyz/" target="_blank">Menutech</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Optimizador Cloudinary Inteligente Nativo
+        const optimizeCloudinaryUrl = (url, options = {}) => {
+            if (!url || typeof url !== 'string' || !url.includes('res.cloudinary.com')) return url;
+            const [baseUrl, hash] = url.split('#');
+            if (!baseUrl.includes('/upload/')) return url;
+            const parts = baseUrl.split('/upload/');
+            let transformations = ['f_auto', 'q_auto'];
+            if (options.width) transformations.push(`w_${options.width}`);
+            if (options.height) transformations.push(`h_${options.height}`);
+            if (options.crop) transformations.push(`c_${options.crop}`);
+            const transformationString = transformations.join(',');
+            const optimizedUrl = `${parts[0]}/upload/${transformationString}/${parts[1]}`;
+            return hash ? `${optimizedUrl}#${hash}` : optimizedUrl;
+        };
+
+        const SOCIAL_ICONS = {
+            instagram: `<svg style="width:22px;height:22px;fill:currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>`,
+            facebook: `<svg style="width:22px;height:22px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>`
+        };
+
+        let currentLang = 'es';
+
+        // Sistema de traducción optimizado con cobertura de campos estáticos y dinámicos
+        function applyLanguage(lang) {
+            currentLang = lang;
+            
+            // 1. Traducción mediante mapeo de atributos data-
+            document.querySelectorAll('[data-es]').forEach(el => {
+                el.textContent = el.getAttribute(`data-${lang}`);
+            });
+
+            // 2. Mapeo forzado mediante diccionario unificado inmune a sobreescritura externa
+            const dict = DICTIONARY[lang];
+            if (dict) {
+                const targetMappings = {
+                    'menu-home': dict.home,
+                    'menu-about': dict.about,
+                    'menu-gallery': dict.gallery,
+                    'menu-contact': dict.contact,
+                    'about-title': dict.aboutTitle,
+                    'about-subtitle': dict.aboutSubtitle,
+                    'about-p1': dict.aboutP1,
+                    'about-p2': dict.aboutP2,
+                    'about-p3': dict.aboutP3,
+                    'gallery-title': dict.galleryTitle,
+                    'gallery-subtitle': dict.gallerySubtitle,
+                    'info-title': dict.infoTitle,
+                    'info-subtitle': dict.infoSubtitle,
+                    'info-hours': dict.hours,
+                    'footer-hours': dict.hours,
+                    'order-online-btn': dict.orderOnline,
+                    'view-gallery-btn': dict.viewGallery,
+                    'hero-jaripeo-tag': dict.jaripeo,
+                    'info-h4-hours': dict.openingHours,
+                    'info-h4-phone': dict.contactPhone,
+                    'info-h4-address': dict.contactAddress,
+                    'footer-contact-title': dict.contactUs,
+                    'footer-hours-title': dict.openingHours
+                };
+
+                Object.keys(targetMappings).forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el && targetMappings[id]) {
+                        el.textContent = targetMappings[id];
+                    }
+                });
+
+                const fPhone = document.getElementById('footer-phone');
+                if (fPhone) fPhone.textContent = dict.phone;
+            }
+
+            // 3. Reconfiguración idiomática del endpoint para Order Online
+            const orderBtn = document.getElementById('order-online-btn');
+            if (orderBtn) {
+                orderBtn.href = `https://nuevaeratacos.onlineordering.io/${lang}?locationId=1446705&orderMode=in_store_pickup`;
+            }
+
+            // 4. Actualización estilística de botones de lenguaje en Navbar
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (!esBtn || !enBtn) return;
+
+            if (lang === 'es') {
+                esBtn.style.fontWeight = '800'; esBtn.style.color = 'var(--color-primary)';
+                enBtn.style.fontWeight = '400'; enBtn.style.color = 'var(--color-text-light)';
+            } else {
+                enBtn.style.fontWeight = '800'; enBtn.style.color = 'var(--color-primary)';
+                esBtn.style.fontWeight = '400'; esBtn.style.color = 'var(--color-text-light)';
+            }
+        }
+
+        function updateUI(data) {
+            console.log("MT Jaripeo Suite: Syncing content", data);
+            if (!data) return;
+
+            if (data.lang) {
+                currentLang = data.lang;
+            }
+
+            if (data.title) {
+                const navBrand = document.getElementById('nav-brand');
+                if (navBrand) navBrand.textContent = data.title;
+            }
+
+            if (data.logoImg) {
+                const logo = document.getElementById('hero-logo');
+                const favicon = document.getElementById('favicon');
+                const optimizedLogo = optimizeCloudinaryUrl(data.logoImg, { width: 250 });
+                if (logo) logo.src = optimizedLogo;
+                if (favicon) favicon.href = optimizedLogo;
+            }
+
+            if (data.heroAddress !== undefined) {
+                const addr = document.getElementById('hero-address');
+                if (addr) {
+                    addr.innerHTML = `<svg style="width:18px;height:18px;fill:currentColor;vertical-align:middle;margin-right:6px;" viewBox="0 0 24 24"><path d="M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2M12,4A5,5 0 0,1 17,9C17,12.42 13,17.64 12,18.9C11,17.64 7,12.42 7,9A5,5 0 0,1 12,4M12,6A3,3 0 0,0 9,9A3,3 0 0,0 12,12A3,3 0 0,0 15,9A3,3 0 0,0 12,6Z"/></svg>${data.heroAddress}`;
+                }
+            }
+
+            const sections = {
+                'about-section': data.showAbout !== false,
+                'gallery-section': data.showGallery !== false,
+                'info-section': data.showInfo !== false
+            };
+            Object.keys(sections).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.style.display = sections[id] ? '' : 'none';
+            });
+
+            if (data.heroImg) {
+                const heroSection = document.getElementById('hero-section');
+                if (heroSection) heroSection.style.backgroundImage = `url('${optimizeCloudinaryUrl(data.heroImg, { width: 1920 })}')`;
+            }
+
+            if (data.aboutImg1) {
+                const img = document.getElementById('about-img-1');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg1, { width: 800 });
+            }
+            if (data.aboutImg2) {
+                const img = document.getElementById('about-img-2');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg2, { width: 800 });
+            }
+
+            if (data.info) {
+                if (currentLang === 'es' && DICTIONARY.es) {
+                    document.getElementById('info-hours').innerHTML = DICTIONARY.es.hours;
+                    document.getElementById('footer-hours').innerHTML = DICTIONARY.es.hours;
+                } else {
+                    const hoursEl = document.getElementById('info-hours');
+                    const addressEl = document.getElementById('info-address');
+                    if (hoursEl) hoursEl.innerHTML = (data.info.hours || '').replace(/\n/g, '<br>');
+                    if (addressEl) addressEl.textContent = data.info.address || '';
+                    const fHours = document.getElementById('footer-hours');
+                    const fAddress = document.getElementById('footer-address');
+                    if (fHours) fHours.innerHTML = (data.info.hours || '').replace(/\n/g, '<br>');
+                    if (fAddress) fAddress.textContent = data.info.address || '';
+                }
+                const phoneEl = document.getElementById('info-phone');
+                if (phoneEl) phoneEl.textContent = data.info.phone || '';
+                const fPhone = document.getElementById('footer-phone');
+                if (fPhone) fPhone.textContent = data.info.phone ? `${currentLang === 'es' ? 'Teléfono' : 'Phone'}: ${data.info.phone}` : '';
+            }
+
+            if (data.socials) {
+                const container = document.getElementById('social-icons');
+                if (container) {
+                    container.innerHTML = data.socials.map(s => `
+                        <a href="${s.url}" target="_blank" class="social-icon" aria-label="${s.platform}">
+                            ${SOCIAL_ICONS[s.platform] || ''}
+                        </a>
+                    `).join('');
+                }
+            }
+
+            if (data.gallery) {
+                const container = document.getElementById('gallery-container');
+                if (container) {
+                    container.innerHTML = data.gallery.map(img => `
+                        <div class="gallery-item">
+                            <img src="${optimizeCloudinaryUrl(img, { width: 600, height: 600, crop: 'fill' })}" class="gallery-img" loading="lazy" width="300" height="300" alt="Galería Jaripeo">
+                        </div>
+                    `).join('');
+                }
+            }
+
+            // Forzar consistencia de traducción tras actualización de datos
+            applyLanguage(currentLang);
+        }
+
+        // Interceptación de mensajes de actualización del editor Menutech
+        window.addEventListener('message', (event) => {
+            if (event.data.type === 'UPDATE_CONTENT') {
+                updateUI(event.data.data);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            if (window.MENU_TECH_STATE) {
+                updateUI(window.MENU_TECH_STATE);
+            }
+
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn) esBtn.addEventListener('click', () => applyLanguage('es'));
+            if (enBtn) enBtn.addEventListener('click', () => applyLanguage('en'));
+
+            // Click-to-Locate Suite Engine Corporativo
+            document.body.addEventListener('click', (e) => {
+                let target = e.target;
+                while (target && target !== document.body) {
+                    if (target.id && (
+                        target.id === 'nav-brand' ||
+                        target.id === 'hero-logo' ||
+                        target.id === 'hero-section' ||
+                        target.id === 'order-online-btn' ||
+                        target.id === 'hero-address' ||
+                        target.id.startsWith('about-') ||
+                        target.id === 'gallery-container' ||
+                        target.id === 'info-section' ||
+                        target.id.startsWith('info-') ||
+                        target.id.startsWith('footer-') ||
+                        target.id === 'social-icons'
+                    )) {
+                        window.parent.postMessage({ type: 'SCROLL_TO', id: target.id }, '*');
+                        break;
+                    }
+                    target = target.parentElement;
+                }
+            });
+            
+            // Mobile Toggler Nav
+            const navbarToggler = document.getElementById('navbar-toggler');
+            const navMenu = document.getElementById('nav-menu');
+
+            navbarToggler.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                navbarToggler.classList.toggle('active');
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!navbarToggler.contains(e.target) && !navMenu.contains(e.target)) {
+                    navMenu.classList.remove('active');
+                    navbarToggler.classList.remove('active');
+                }
+            });
+
+            // Scroll Dynamic Header class
+            const navbar = document.querySelector('.navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 60) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // Scroll Animations Suite (Intersection Observer)
+            const revealOptions = { root: null, rootMargin: '0px', threshold: 0.12 };
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, revealOptions);
+
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+        });
+    </script>
+</body>
+</html>
